@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940809627471",
+    "project_id": "rememberwell",
+    "storage_bucket": "rememberwell.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940809627471:android:290da4349d6379ba82873a",
+        "android_client_info": {
+          "package_name": "com.example.rememberwell"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV_fx7Qs-EBkFHq7s3REmYbLBRnKj2uzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
